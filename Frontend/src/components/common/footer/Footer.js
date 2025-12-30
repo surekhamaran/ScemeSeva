@@ -58,7 +58,7 @@ const Footer = () => {
                             <img src={mail} alt="mail" />
                             <p className="font-medium">
                                 <span className="font-bold">Email: </span>
-                                9582anupamk@gmail.com
+                                surekhamaran121@gmail.com
                             </p>
                         </div>
                     </div>
@@ -111,7 +111,7 @@ const Footer = () => {
                     className="flex items-center gap-2 mb-2">
                     <p className="font-mono font-bold text-xl py-1">
                         <span className="shiny-text text-[#FF0000]">
-                            Developed by @9582anupam
+                            Developed by @surekhamaran
                         </span>
                         {/* white color icon */}
                         <OpenInNewIcon className="w-6 h-6 text-white ml-1 " />
